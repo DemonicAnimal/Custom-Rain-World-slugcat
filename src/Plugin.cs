@@ -6,14 +6,14 @@ using static SlugBase.Features.FeatureTypes;
 
 namespace SlugTemplate
 {
-    [BepInPlugin(MOD_ID, "Slugcat Template", "0.1.0")]
+    [BepInPlugin(MOD_ID, "Super cool mod", "0.1.0")]
     class Plugin : BaseUnityPlugin
     {
-        private const string MOD_ID = "author.slugtemplate";
+        private const string MOD_ID = "DemonicAnimal.Super cool mod";
 
-        public static readonly PlayerFeature<float> SuperJump = PlayerFloat("slugtemplate/super_jump");
-        public static readonly PlayerFeature<bool> ExplodeOnDeath = PlayerBool("slugtemplate/explode_on_death");
-        public static readonly GameFeature<float> MeanLizards = GameFloat("slugtemplate/mean_lizards");
+        public static readonly PlayerFeature<float> SuperJump = PlayerFloat("Super cool mod/super_jump");
+        public static readonly PlayerFeature<bool> ExplodeOnDeath = PlayerBool("Super cool mod/explode_on_death");
+        public static readonly GameFeature<float> MeanLizards = GameFloat("Super cool mod/mean_lizards");
 
 
         // Add hooks
