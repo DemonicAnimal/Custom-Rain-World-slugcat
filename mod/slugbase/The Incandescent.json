@@ -1,0 +1,14 @@
+{
+	"id": "Incandescent",
+	"name": "The Incandescent",
+	"description": "This slugcat can emit a bright flash of light from their body to ward off and temporarily blind anything unlucky enough to be looking in their direction.",
+	"features": {
+		"color": "???",
+		"Super cool mod/super_jump": 0.5,
+		"Super cool mod/explode_on_death": true,
+		
+		"select_menu_scene": "Slugcat_Incandescent",
+		"select_menu_scene_ascended": "Ghost_Incandescent",
+		"Super cool mod/mean_lizards": 0.8
+	}
+}
