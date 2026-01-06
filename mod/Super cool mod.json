@@ -1,0 +1,10 @@
+﻿{
+	"id": "DemonicAnimal.Super cool mod",
+	"name": "Super cool mod",
+	"version": "0.1.0",
+	"authors": "DemonicAnimal",
+	"description": "A mod that adds a new (probably not very good) slugcat to rainworld!",
+	"requirements": [ "slime-cubed.slugbase" ],
+	"requirements_names": [ "SlugBase" ],
+	"tags": [ "Custom Slugcat" ]
+}
